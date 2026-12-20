@@ -1,4 +1,4 @@
-# Hyundai_Stock_Price Simulator
+<img width="2093" height="1173" alt="image" src="https://github.com/user-attachments/assets/3d3458c8-1826-4068-806d-d503f6794d19" /><img width="2093" height="1173" alt="image" src="https://github.com/user-attachments/assets/d59ab27b-fa6c-4e01-a3a4-730644ce325d" /># Hyundai_Stock_Price Simulator
 
 ## Main Goal/Aim ##
 Underwent DCF Analysis through WACC-based discount rate to analyse and forecast the expected growth of Hyundai within the next 5 years. In addition, simulated share price analysis using Monte Carlo simulations, modelling both uncertainty and risk. This DCF Model has been built with the assumption that Hyundai is going to launch its IPO just like top-tier Korean Semi-Conductor Company, SK Hynix where they have underwent IPO in 2026. As such, I hope that this model for future investors give deeper insights into the valuation of business.
@@ -50,6 +50,11 @@ WACC has been generated from the DCF modelling of share prices, using historical
 * Financial modelling
 * Statistical analysis
 * Data cleaning and visualisation
+
+
+![Uploading image.png…]()
+
+
 
 ## Limitations:
 
