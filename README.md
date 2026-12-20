@@ -14,7 +14,6 @@ Underwent DCF Analysis through WACC-based discount rate to analyse and forecast 
 
   Here, I have used the WACC I have obtained from Alphaspread as a discounting factor for Hyundai for transparency and higher accuracy.
 
-  
 
 - Excel File:
 
@@ -35,6 +34,23 @@ There lies significance variances in the true history of stock prices for Hyunda
 WACC has been generated from the DCF modelling of share prices, using historical growth patterns to generate reasonable data. After some testing, Share price tends to differ in prices of roughly 0% to 309%. We take 0%, only if the given Firm Value comes out as a negative value from the simulations, which is a reasonable assumption to make.
 
 
+## Key Features:
+
+* Historical share price visualisation
+* Monte Carlo simulation analysis
+* Probability of exceeding a reference share price
+* Simulated price distribution
+* Interactive Power BI dashboard
+* Statistical analysis of simulated outcomes
+
+
+## Tools and Skills
+* Power BI Desktop
+* DAX
+* Financial modelling
+* Statistical analysis
+* Data cleaning and visualisation
+
 ## Limitations:
 
 - Calculation of WACC using my approach to generate and forecast projected revenue using historical mean and standard deviation ultimately led to significant variance in the outcome of the FCF Calculation, which consequently impact the firm value and share price calculation
@@ -49,6 +65,9 @@ WACC has been generated from the DCF modelling of share prices, using historical
 - When calculating the cost of equity, can also utilise the Dividend Growth Model to historically track change in cost of equity throughout time
 
 - Double confirmation of dataset and calculation of key components like Capital Expenditures captured within the file. So far, I have realistically assumed off of the financial statements to estimate the capital expenditures and other components that were not directly listed
+
+
+
 
 ## References:
 - https://www.hyundai.com/worldwide/en/company/ir/financial-information/quarterly-earnings
