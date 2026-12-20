@@ -51,8 +51,6 @@ WACC has been generated from the DCF modelling of share prices, using historical
 * Data cleaning and visualisation
 
 
-![Uploading image.png…]()
-
 
 
 ## Limitations:
