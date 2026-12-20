@@ -59,6 +59,7 @@ WACC has been generated from the DCF modelling of share prices, using historical
 
 - Used the CAPM approach to calculate cost of equity that impacts the overall WACC. However, limitations of this exist such as Beta being a measure of systematic risk faced by holding Hyundai shares and thus cannot be accurately measured, the Market Rate also needs to be approximated and cannot be pinpointed and a higher beta does not necessarily yield greater returns and thus shows very little correlation between High Beta (High systematic risk) vs Shareholder Returns
 
+- Simulation results depend on the underlying model assumptions and historical data. They do not guarantee future share prices.
 
 ## Potential Improvements:
 
